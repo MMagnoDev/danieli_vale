@@ -125,6 +125,21 @@ details[open] .plus {
   display: block;
 }
 
+.header-logo {
+  max-width: 240px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.footer-logo {
+  max-width: 220px;
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: brightness(0) invert(1);
+}
+
 /* Hero ocupando 100% da tela */
 .hero-fold {
   min-height: 100vh;

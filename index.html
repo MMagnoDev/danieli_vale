@@ -603,11 +603,72 @@
       }
     };
 
+    const initServicesCarousel = () => {
+      const track = document.querySelector('.services-track');
+      if (!track) return;
+
+      const isReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (isReducedMotion) return;
+
+      let timer = null;
+      let resumeTimer = null;
+      let isInteracting = false;
+      const intervalMs = 3000;
+
+      const advance = () => {
+        if (isInteracting || document.visibilityState === 'hidden') return;
+        const maxScroll = track.scrollWidth - track.clientWidth;
+        if (maxScroll <= 4) return;
+
+        const firstCard = track.querySelector('.service-card');
+        if (!firstCard) return;
+        const gap = parseFloat(window.getComputedStyle(track).gap) || 20;
+        const step = firstCard.getBoundingClientRect().width + gap;
+
+        if (track.scrollLeft >= maxScroll - 8) {
+          track.scrollTo({ left: 0, behavior: 'smooth' });
+        } else {
+          const nextLeft = Math.min(track.scrollLeft + step, maxScroll);
+          track.scrollTo({ left: nextLeft, behavior: 'smooth' });
+        }
+      };
+
+      const start = () => {
+        if (timer) clearInterval(timer);
+        timer = setInterval(advance, intervalMs);
+      };
+
+      const pause = () => {
+        isInteracting = true;
+        if (resumeTimer) clearTimeout(resumeTimer);
+      };
+
+      const resume = () => {
+        if (resumeTimer) clearTimeout(resumeTimer);
+        resumeTimer = setTimeout(() => {
+          isInteracting = false;
+        }, 2500);
+      };
+
+      track.addEventListener('touchstart', pause, { passive: true });
+      track.addEventListener('touchend', resume, { passive: true });
+      track.addEventListener('touchcancel', resume, { passive: true });
+      track.addEventListener('pointerdown', pause, { passive: true });
+      track.addEventListener('pointerup', resume, { passive: true });
+      track.addEventListener('mouseenter', pause);
+      track.addEventListener('mouseleave', () => {
+        isInteracting = false;
+      });
+
+      start();
+    };
+
     window.addEventListener('beforeprint', revealAllElements);
 
     const bootstrap = () => {
       initSmoothScroll();
       initRevealOnScroll();
+      initServicesCarousel();
     };
 
     if (document.readyState === 'loading') {

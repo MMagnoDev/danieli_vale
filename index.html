@@ -2,618 +2,537 @@
 <html lang="pt-BR">
 
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- SEO Meta Tags -->
-  <title>Valorizza Gestão Financeira — Danieli Vale | Contadora e Especialista em Gestão Financeira</title>
+  <title>Valorizza Gestão Financeira — Danieli Vale</title>
   <meta name="description"
-    content="Valorizza Gestão Financeira por Danieli Vale. Estrutura de gestão financeira 100% remota, BPO financeiro e olhar estratégico para impulsionar a sua empresa.">
+    content="A Valorizza cuida do financeiro da sua empresa, 100% online, para você ter clareza, tempo livre e tranquilidade para crescer.">
 
-  <!-- Google Fonts Preconnect and Import -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Urbanist:ital,wght@0,200;0,300;0,400;0,500;0,600;1,300;1,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Urbanist:wght@300;400;500;600&display=swap"
     rel="stylesheet">
 
-  <!-- Preload da imagem principal hero -->
-  <link rel="preload" as="image" href="img/danieli-hero.jpg" fetchpriority="high">
-
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="assets/css/style.css?v=12">
 </head>
 
 <body>
 
-  <div class="site-wrapper">
+  <div
+    style="width:100%;background:#F1EDE9;color:#000C2E;font-family:Manrope,sans-serif;font-size:17px;line-height:1.6">
 
-    <!-- 1. HERO SECTION (100% da tela com imagem de fundo) -->
-    <section class="hero-full" id="hero">
+    <!-- HERO FOLD (100% da tela) -->
+    <div class="hero-fold">
 
-      <!-- Imagem de Fundo Cobrindo 100% da Hero (Desktop & Mobile) -->
-      <div class="hero-bg-wrapper" aria-hidden="true">
-        <picture>
-          <source media="(max-width: 768px)" srcset="img/danieli-hero-mobile.jpg">
-          <img src="img/danieli-hero.jpg" alt="Danieli Vale — Valorizza Gestão Financeira" class="hero-bg-img" fetchpriority="high">
-        </picture>
-        <div class="hero-bg-overlay"></div>
+      <!-- HEADER -->
+      <header class="site-header"
+      style="width:100%;max-width:1200px;margin:0 auto;padding:24px 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+      <a href="#topo" style="display:flex;align-items:center;gap:14px">
+        <svg width="30" height="34" viewBox="0 0 30 34" aria-hidden="true">
+          <path d="M3 2h24M3 32h24M5 2c0 10 20 12 20 30M25 2c0 18-20 20-20 30" fill="none" stroke="#000C2E"
+            stroke-width="1.6"></path>
+        </svg>
+        <span style="display:flex;flex-direction:column;line-height:1.1">
+          <span class="brand-title"
+            style="font-family:Urbanist,sans-serif;font-size:26px;letter-spacing:.14em;font-weight:400">VALORIZZA</span>
+          <span class="brand-subtitle" style="font-size:10px;letter-spacing:.26em;font-weight:600;color:#454B63">GESTÃO
+            FINANCEIRA</span>
+        </span>
+      </a>
+      <nav class="site-nav"
+        style="display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;font-size:15px;font-weight:600">
+        <a href="#servicos" style="padding:12px 0">Serviços</a>
+        <a href="#sobre" style="padding:12px 0">Sobre a Danieli</a>
+        <a href="#perguntas" style="padding:12px 0">Perguntas</a>
+        <a class="btn"
+          href="https://wa.me/5569992693416?text=Oi%2C%20Danieli!%20Vi%20o%20site%20da%20Valorizza%20e%20quero%20organizar%20o%20financeiro%20da%20minha%20empresa."
+          target="_blank" rel="noopener noreferrer"
+          style="background:#7A5C45;color:#FFFFFF;padding:13px 22px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">WhatsApp</a>
+      </nav>
+    </header>
+
+    <!-- 1. HERO -->
+    <section id="topo" class="hero-section"
+      style="width:100%;max-width:1200px;margin:0 auto;padding:40px 32px 88px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+      <div class="reveal" style="flex:1 1 440px;min-width:0">
+        <p
+          style="margin:0 0 20px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#7A5C45">
+          Gestão financeira 100% online · Todo o Brasil</p>
+        <h1 class="hero-title-main"
+          style="margin:0 0 24px;font-family:Urbanist,sans-serif;font-weight:300;font-size:clamp(40px,5.4vw,72px);line-height:1.05;letter-spacing:-.01em">
+          Você fatura. Mas sabe quanto sobra?</h1>
+        <p class="hero-lead-text" style="margin:0 0 36px;font-size:19px;max-width:520px;color:#2E3550">A Valorizza cuida
+          do financeiro da sua empresa, 100% online, para você ter clareza, tempo livre e tranquilidade para crescer.
+        </p>
+        <a class="btn cta-full-mobile"
+          href="https://wa.me/5569992693416?text=Oi%2C%20Danieli!%20Vi%20o%20site%20da%20Valorizza%20e%20quero%20organizar%20o%20financeiro%20da%20minha%20empresa."
+          target="_blank" rel="noopener noreferrer"
+          style="background:#7A5C45;color:#FFFFFF;padding:16px 32px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;min-height:52px;box-sizing:border-box;display:inline-flex;align-items:center">Quero
+          entender meu financeiro</a>
+        <p style="margin:16px 0 0;font-size:14px;color:#454B63">Conversa inicial pelo WhatsApp.</p>
       </div>
-
-      <!-- Conteúdo Editorial Sobreposto -->
-      <div class="container hero-container">
-
-        <!-- Header da Hero com Logotipo -->
-        <header class="hero-header">
-          <div class="hero-brand">
-            <img src="logo.png" alt="Valorizza Gestão Financeira" class="logotipo-img">
-          </div>
-        </header>
-
-        <!-- Corpo Principal da Hero -->
-        <div class="hero-body">
-          <h1 class="hero-title">Gestão financeira estratégica, remota e humana para o seu negócio.</h1>
-          <p class="hero-desc">Atuamos como o braço financeiro da sua empresa, cuidando da rotina diária para você ter mais clareza, segurança e tempo para focar no crescimento.</p>
-          <div class="hero-actions">
-            <a href="https://wa.me/5569992693416?text=Ol%C3%A1%2C%20Danieli!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Valorizza%20Gest%C3%A3o%20Financeira."
-              class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="Falar com Danieli Vale no WhatsApp">
-              Falar com Danieli Vale
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-          </div>
+      <div class="hero-photo-col reveal reveal-scale" style="flex:1 1 360px;min-width:0;display:flex;justify-content:flex-end">
+        <div class="photo-frame" style="max-width:480px;aspect-ratio:4/5">
+          <img src="assets/images/danieli-hero.webp" alt="Danieli Vale — Valorizza Gestão Financeira" fetchpriority="high">
         </div>
-
-      </div>
-
-    </section>
-
-    <!-- 2. CONHEÇA A VALORIZZA & DANIELI VALE -->
-    <section class="section sobre-novais-section" id="sobre-escritorio">
-      <div class="container">
-
-        <!-- Manifesto Institucional Editorial (Design de Alto Padrão) -->
-        <div class="manifesto-editorial reveal">
-          <div class="manifesto-grid">
-
-            <!-- Coluna 1: Frase Editorial de Destaque -->
-            <div class="manifesto-statement-col">
-              <h2 class="manifesto-quote">
-                “O empresário não precisa fazer tudo sozinho para manter o controle financeiro da sua empresa.”
-              </h2>
-              <p class="manifesto-tagline">
-                Estrutura de gestão financeira 100% remota com proximidade, processos organizados e números confiáveis no seu dia a dia.
-              </p>
-            </div>
-
-            <!-- Coluna 2: Detalhamento & Pilares Estruturados -->
-            <div class="manifesto-narrative-col">
-              <p class="manifesto-paragraph-lead">
-                Através da <strong>Valorizza Gestão Financeira</strong>, atuamos como o <em>braço financeiro do seu negócio</em>. Assumimos a execução das rotinas diárias, acompanhamos seus resultados e transformamos números em <strong>informações estratégicas que facilitam suas decisões</strong>.
-              </p>
-
-              <div class="manifesto-features-list">
-                <div class="manifesto-feature-item">
-                  <span class="feature-marker">01</span>
-                  <div class="feature-text">
-                    <h4>Gestão 100% Remota</h4>
-                    <p>Atendimento próximo e contínuo para empresas de qualquer região do país, com agilidade e tecnologia.</p>
-                  </div>
-                </div>
-
-                <div class="manifesto-feature-item">
-                  <span class="feature-marker">02</span>
-                  <div class="feature-text">
-                    <h4>Rotina &amp; Confiabilidade</h4>
-                    <p>Contas a pagar e receber, conciliações e fluxo de caixa sob controle rigoroso e pontual.</p>
-                  </div>
-                </div>
-
-                <div class="manifesto-feature-item">
-                  <span class="feature-marker">03</span>
-                  <div class="feature-text">
-                    <h4>Clareza para Decidir</h4>
-                    <p>Relatórios objetivos e leitura gerencial para que você foque com tranquilidade no crescimento do negócio.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <!-- Vitrine da Fundadora: Danieli Vale -->
-        <div class="socias-showcase">
-
-          <article class="socia-row reveal" id="danieli-vale">
-            <div class="socia-text-col">
-              <h3 class="socia-name">Danieli Vale</h3>
-              <span class="socia-role">Contadora &bull; Especialista em Gestão Financeira &bull; Fundadora da Valorizza</span>
-              <div class="socia-bio">
-                <p>Sou Danieli Vale, contadora e fundadora da Valorizza Gestão Financeira. Minha trajetória no setor bancário, aliada à formação contábil, me proporcionou uma visão estratégica sobre negócios, finanças e a importância de decisões bem fundamentadas.</p>
-                <p>Acredito que o empresário não precisa fazer tudo sozinho para manter o controle financeiro da sua empresa. Por isso, através da Valorizza, ofereço uma estrutura de gestão financeira 100% remota, capaz de atender empresas com proximidade e organização.</p>
-                
-                <div class="socia-bio-collapse" id="bio-danieli-more">
-                  <div class="socia-bio-collapse-inner">
-                    <p>Atuamos como o braço financeiro do seu negócio, cuidando das rotinas financeiras, acompanhando resultados e transformando números em informações que facilitam suas decisões.</p>
-                    <p>Meu diferencial é unir a execução financeira a um olhar estratégico e humano, compreendendo a realidade de cada empresa e proporcionando ao empresário mais clareza, segurança e tempo para focar no crescimento do seu negócio.</p>
-                    <blockquote class="bio-quote-callout">
-                      “Para mim, gestão financeira vai além dos números. É sobre valorizar o tempo, o dinheiro e as decisões de quem empreende.”
-                    </blockquote>
-                  </div>
-                </div>
-
-                <button type="button" class="btn-toggle-bio" aria-expanded="false" aria-controls="bio-danieli-more">
-                  <span class="btn-toggle-text">Mostrar mais</span>
-                  <svg class="btn-toggle-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13">
-                    <polyline points="6 9 12 15 18 9"></polyline>
-                  </svg>
-                </button>
-              </div>
-
-              <a href="https://wa.me/5569992693416?text=Ol%C3%A1%2C%20Danieli!%20Gostaria%20de%20conversar%20sobre%20a%20gest%C3%A3o%20financeira%20da%20minha%20empresa." class="socia-direct-link" target="_blank" rel="noopener noreferrer">
-                <span>Falar diretamente com Danieli Vale</span>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="16" height="16">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </a>
-            </div>
-
-            <div class="socia-image-col">
-              <div class="socia-image-wrapper">
-                <img src="img/danieli-bio.jpg" alt="Danieli Vale — Fundadora da Valorizza Gestão Financeira" class="socia-img" loading="lazy">
-              </div>
-            </div>
-          </article>
-
-        </div>
-
-        <!-- Pilares e Diferenciais Institucionais -->
-        <div class="pilares-institucionais-header reveal">
-          <h3 class="section-subtitle-editorial">Gestão que valoriza o tempo e as decisões de quem empreende</h3>
-        </div>
-
-        <div class="basic-grid">
-
-          <!-- Foto / Conceito -->
-          <div class="split-image-container reveal reveal-scale">
-            <img src="img/danieli-pilares.jpg" alt="Danieli Vale — Valorizza Gestão Financeira" class="split-image"
-              loading="lazy">
-          </div>
-
-          <!-- Os 4 Pilares -->
-          <div class="pilares-basic-list">
-
-            <div class="pilar-basic-card reveal reveal-delay-1">
-              <h4>Estrutura 100% Remota</h4>
-              <p>Atendimento a empresas de qualquer localização com proximidade, processos digitais ágeis e organização impecável no dia a dia.</p>
-            </div>
-
-            <div class="pilar-basic-card reveal reveal-delay-2">
-              <h4>Visão Bancária &amp; Contábil</h4>
-              <p>Trajetória sólida no setor bancário somada à formação contábil para oferecer análises fundamentadas e visão estratégica do negócio.</p>
-            </div>
-
-            <div class="pilar-basic-card reveal reveal-delay-3">
-              <h4>Braço Financeiro Dedicado</h4>
-              <p>Cuidamos de rotinas operacionais, conciliações, pagamentos e recebimentos para que você ganhe tempo e tranquilidade para crescer.</p>
-            </div>
-
-            <div class="pilar-basic-card reveal reveal-delay-4">
-              <h4>Olhar Estratégico &amp; Humano</h4>
-              <p>Compreendemos a realidade da sua empresa, transformando dados frios em inteligência prática e decisões bem fundamentadas.</p>
-            </div>
-
-          </div>
-
-        </div>
-
-        <!-- 4 Áreas de Destaque -->
-        <div class="avaliacao-box reveal">
-          <h4>Soluções Especializadas em Gestão Financeira</h4>
-          <div class="avaliacao-methods-grid">
-            <div class="method-item reveal reveal-delay-1">
-              <span>BPO Financeiro Completo</span>
-            </div>
-            <div class="method-item reveal reveal-delay-2">
-              <span>Contas a Pagar &amp; Receber</span>
-            </div>
-            <div class="method-item reveal reveal-delay-3">
-              <span>Fluxo de Caixa &amp; Conciliação</span>
-            </div>
-            <div class="method-item reveal reveal-delay-4">
-              <span>Relatórios &amp; DRE Gerencial</span>
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
-    <!-- 3. SERVIÇOS & SOLUÇÕES FINANCEIRAS -->
-    <section class="section section-dark servicos-section" id="servicos">
-      <div class="container">
+    </div><!-- /hero-fold -->
 
-        <div class="servicos-header reveal">
-          <h2 class="section-title">Como Ajudamos Sua Empresa</h2>
-          <p class="section-lead">Estrutura completa de gestão financeira para trazer clareza nos números, previsibilidade de caixa e segurança nas decisões.</p>
+    <!-- 2. DORES -->
+    <section style="width:100%;background:#FFFFFF">
+      <div class="section-box reveal"
+        style="width:100%;max-width:1200px;margin:0 auto;padding:96px 32px;box-sizing:border-box">
+        <p
+          style="margin:0 0 16px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#7A5C45">
+          Você se reconhece?</p>
+        <h2 class="section-heading"
+          style="margin:0 0 56px;max-width:760px;font-family:Urbanist,sans-serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.15">
+          Se isso parece com a sua semana, você não está sozinho(a)</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px">
+          <div class="pain-card reveal reveal-delay-1" style="background:#F1EDE9;padding:28px">
+            <p style="margin:0 0 12px;font-family:Urbanist,sans-serif;font-size:15px;font-weight:600;color:#7A5C45">01
+            </p>
+            <p style="margin:0;font-size:18px">Você olha o saldo do banco e tenta adivinhar se a empresa teve lucro.</p>
+          </div>
+          <div class="pain-card reveal reveal-delay-2" style="background:#F1EDE9;padding:28px">
+            <p style="margin:0 0 12px;font-family:Urbanist,sans-serif;font-size:15px;font-weight:600;color:#7A5C45">02
+            </p>
+            <p style="margin:0;font-size:18px">Uma conta vence e você só lembra quando o boleto já atrasou.</p>
+          </div>
+          <div class="pain-card reveal reveal-delay-3" style="background:#F1EDE9;padding:28px">
+            <p style="margin:0 0 12px;font-family:Urbanist,sans-serif;font-size:15px;font-weight:600;color:#7A5C45">03
+            </p>
+            <p style="margin:0;font-size:18px">O dinheiro da empresa e o da sua casa se misturam.</p>
+          </div>
+          <div class="pain-card reveal reveal-delay-1" style="background:#F1EDE9;padding:28px">
+            <p style="margin:0 0 12px;font-family:Urbanist,sans-serif;font-size:15px;font-weight:600;color:#7A5C45">04
+            </p>
+            <p style="margin:0;font-size:18px">Você é dono, vendedor, atendente e ainda o financeiro.</p>
+          </div>
+          <div class="pain-card reveal reveal-delay-2" style="background:#F1EDE9;padding:28px">
+            <p style="margin:0 0 12px;font-family:Urbanist,sans-serif;font-size:15px;font-weight:600;color:#7A5C45">05
+            </p>
+            <p style="margin:0;font-size:18px">A empresa fatura mais, mas parece que sobra cada vez menos.</p>
+          </div>
+          <div class="pain-card reveal reveal-delay-3" style="background:#F1EDE9;padding:28px">
+            <p style="margin:0 0 12px;font-family:Urbanist,sans-serif;font-size:15px;font-weight:600;color:#7A5C45">06
+            </p>
+            <p style="margin:0;font-size:18px">No fim do dia o corpo para, mas a cabeça segue preocupada com dinheiro.
+            </p>
+          </div>
         </div>
+        <p class="pain-closing"
+          style="margin:56px 0 0;max-width:820px;font-family:Urbanist,sans-serif;font-size:clamp(22px,2.4vw,30px);line-height:1.35;font-weight:400">
+          Isso não é falta de capacidade. É falta de tempo e de método. E método a gente constrói junto.</p>
+      </div>
+    </section>
 
-        <div class="carousel-container reveal" id="planos-carousel-container">
-          <button class="carousel-nav-btn carousel-prev" id="planos-prev-btn" aria-label="Opção anterior">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="15 18 9 12 15 6"></polyline>
+    <!-- 3. MANIFESTO -->
+    <section style="width:100%;background:#000C2E;color:#F1EDE9">
+      <div class="section-box-lg reveal"
+        style="width:100%;max-width:1200px;margin:0 auto;padding:104px 32px;box-sizing:border-box">
+        <p
+          style="margin:0 0 16px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#C4A58C">
+          Nossa forma de trabalhar</p>
+        <h2
+          style="margin:0 0 32px;max-width:900px;font-family:Urbanist,sans-serif;font-weight:300;font-size:clamp(32px,4.2vw,56px);line-height:1.12">
+          Você não precisa carregar o financeiro sozinho(a)</h2>
+        <p class="manifesto-lead" style="margin:0 0 20px;max-width:720px;font-size:19px;color:#D5D8E3">Gestão financeira
+          não é custo, é proteção. Planejar custa menos do que consertar. E lucro não nasce da sorte: nasce de método e
+          de alguém cuidando dos números com responsabilidade.</p>
+        <p class="manifesto-lead manifesto-lead-last"
+          style="margin:0 0 64px;max-width:720px;font-size:19px;color:#D5D8E3">A Valorizza transforma o financeiro da
+          sua empresa em algo previsível, seguro e eficiente. Assim, cada minuto do seu dia e cada centavo do seu caixa
+          passam a ser valorizados.</p>
+        <div class="manifesto-pillars"
+          style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:32px">
+          <p
+            style="margin:0;padding-top:20px;border-top:1px solid #977861;font-family:Urbanist,sans-serif;font-size:26px;line-height:1.25">
+            Controle gera clareza.</p>
+          <p
+            style="margin:0;padding-top:20px;border-top:1px solid #977861;font-family:Urbanist,sans-serif;font-size:26px;line-height:1.25">
+            Clareza gera crescimento.</p>
+          <p
+            style="margin:0;padding-top:20px;border-top:1px solid #977861;font-family:Urbanist,sans-serif;font-size:26px;line-height:1.25">
+            Quem valoriza o tempo, governa o dinheiro.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SERVIÇOS -->
+    <section id="servicos" style="width:100%;background:#000C2E;color:#F1EDE9">
+      <div class="section-box reveal"
+        style="width:100%;max-width:1200px;margin:0 auto;padding:96px 32px;box-sizing:border-box">
+        <h2 class="section-heading"
+          style="margin:0 0 56px;max-width:760px;font-family:Urbanist,sans-serif;font-weight:300;font-size:clamp(32px,4.2vw,56px);line-height:1.12">
+          Como a Valorizza devolve o seu tempo</h2>
+        <div class="services-track">
+          <div class="service-card"
+            style="flex:1 0 260px;min-width:0;scroll-snap-align:start;background:#061538;border:1px solid #1F2F63;padding:36px 32px;box-sizing:border-box;display:flex;flex-direction:column">
+            <p
+              style="margin:0 0 16px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#C4A58C">
+              Terceirização do financeiro</p>
+            <h3
+              style="margin:0 0 20px;font-family:Urbanist,sans-serif;font-weight:400;font-size:26px;line-height:1.2;color:#FFFFFF">
+              Seu financeiro em dia, sem depender de você</h3>
+            <p style="margin:0 0 36px;font-size:16px;color:#C9CCD8">A gente assume a rotina que consome as suas horas:
+              pagamentos, recebimentos, cobranças e conferência do banco.</p>
+            <a class="btn"
+              href="https://wa.me/5569992693416?text=Oi%2C%20Danieli!%20Quero%20tirar%20o%20financeiro%20da%20minha%20empresa%20das%20minhas%20costas."
+              target="_blank" rel="noopener noreferrer"
+              style="margin-top:auto;align-self:flex-start;background:#12204A;border:1px solid #3A4572;color:#F1EDE9;padding:14px 20px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;min-height:48px;box-sizing:border-box;display:inline-flex;align-items:center;gap:12px">Quero
+              tirar o financeiro das minhas costas<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"
+                style="flex:none">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="#F1EDE9" stroke-width="1.8"></path>
+              </svg></a>
+          </div>
+          <div class="service-card"
+            style="flex:1 0 260px;min-width:0;scroll-snap-align:start;background:#061538;border:1px solid #1F2F63;padding:36px 32px;box-sizing:border-box;display:flex;flex-direction:column">
+            <p
+              style="margin:0 0 16px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#C4A58C">
+              Acompanhamento financeiro e estratégico</p>
+            <h3
+              style="margin:0 0 20px;font-family:Urbanist,sans-serif;font-weight:400;font-size:26px;line-height:1.2;color:#FFFFFF">
+              Saber seu lucro de verdade e decidir com segurança</h3>
+            <p style="margin:0 0 36px;font-size:16px;color:#C9CCD8">Mostramos de forma visual quanto entrou, quanto saiu
+              e quanto realmente sobrou, e conversamos sobre o próximo passo.</p>
+            <a class="btn"
+              href="https://wa.me/5569992693416?text=Oi%2C%20Danieli!%20Quero%20saber%20o%20lucro%20de%20verdade%20da%20minha%20empresa."
+              target="_blank" rel="noopener noreferrer"
+              style="margin-top:auto;align-self:flex-start;background:#12204A;border:1px solid #3A4572;color:#F1EDE9;padding:14px 20px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;min-height:48px;box-sizing:border-box;display:inline-flex;align-items:center;gap:12px">Quero
+              saber meu lucro de verdade<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"
+                style="flex:none">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="#F1EDE9" stroke-width="1.8"></path>
+              </svg></a>
+          </div>
+          <div class="service-card"
+            style="flex:1 0 260px;min-width:0;scroll-snap-align:start;background:#061538;border:1px solid #1F2F63;padding:36px 32px;box-sizing:border-box;display:flex;flex-direction:column">
+            <p
+              style="margin:0 0 16px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#C4A58C">
+              Terceirização de rotinas administrativas</p>
+            <h3
+              style="margin:0 0 20px;font-family:Urbanist,sans-serif;font-weight:400;font-size:26px;line-height:1.2;color:#FFFFFF">
+              Menos burocracia, mais tempo para o que só você faz</h3>
+            <p style="margin:0 0 36px;font-size:16px;color:#C9CCD8">A papelada e as tarefas repetitivas tomam o tempo
+              que deveria ir para atender, vender e cuidar do seu cliente.</p>
+            <a class="btn"
+              href="https://wa.me/5569992693416?text=Oi%2C%20Danieli!%20Quero%20delegar%20a%20burocracia%20da%20minha%20empresa."
+              target="_blank" rel="noopener noreferrer"
+              style="margin-top:auto;align-self:flex-start;background:#12204A;border:1px solid #3A4572;color:#F1EDE9;padding:14px 20px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;min-height:48px;box-sizing:border-box;display:inline-flex;align-items:center;gap:12px">Quero
+              delegar a burocracia<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="#F1EDE9" stroke-width="1.8"></path>
+              </svg></a>
+          </div>
+          <div class="service-card"
+            style="flex:1 0 260px;min-width:0;scroll-snap-align:start;background:#061538;border:1px solid #1F2F63;padding:36px 32px;box-sizing:border-box;display:flex;flex-direction:column">
+            <p
+              style="margin:0 0 16px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#C4A58C">
+              Certificado digital · PF e PJ</p>
+            <h3
+              style="margin:0 0 20px;font-family:Urbanist,sans-serif;font-weight:400;font-size:26px;line-height:1.2;color:#FFFFFF">
+              Certificado digital sem dor de cabeça</h3>
+            <p style="margin:0 0 36px;font-size:16px;color:#C9CCD8">Precisa para assinar, emitir ou acessar sistemas? A
+              gente orienta do começo ao fim e emite para você ou para a sua empresa.</p>
+            <a class="btn"
+              href="https://wa.me/5569992693416?text=Oi%2C%20Danieli!%20Quero%20emitir%20meu%20certificado%20digital."
+              target="_blank" rel="noopener noreferrer"
+              style="margin-top:auto;align-self:flex-start;background:#12204A;border:1px solid #3A4572;color:#F1EDE9;padding:14px 20px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;min-height:48px;box-sizing:border-box;display:inline-flex;align-items:center;gap:12px">Quero
+              emitir meu certificado<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"
+                style="flex:none">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="#F1EDE9" stroke-width="1.8"></path>
+              </svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PARA QUEM É -->
+    <section style="width:100%;background:#FFFFFF">
+      <div class="section-box split-flex"
+        style="width:100%;max-width:1200px;margin:0 auto;padding:96px 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+        <div class="reveal reveal-scale" style="flex:1 1 360px;min-width:0">
+          <div class="photo-frame" style="max-width:440px;aspect-ratio:4/5">
+            <img src="assets/images/danieli-pilares.webp" alt="Danieli Vale — Valorizza Gestão Financeira" loading="lazy">
+          </div>
+        </div>
+        <div class="reveal" style="flex:1 1 440px;min-width:0">
+          <h2
+            style="margin:0 0 32px;font-family:Urbanist,sans-serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.15">
+            Feito para quem faz o negócio acontecer</h2>
+          <div class="audience-list" style="display:flex;flex-direction:column;gap:0">
+            <p style="margin:0;padding:18px 0;border-top:1px solid #D9D0C7;font-size:18px"><strong
+                style="font-weight:700">Clínicas médicas, clínicas de saúde e estética</strong> que atendem o dia todo e
+              não têm tempo de olhar o caixa.</p>
+            <p style="margin:0;padding:18px 0;border-top:1px solid #D9D0C7;font-size:18px"><strong
+                style="font-weight:700">Prestadores de serviço</strong> que fecham o mês sem saber ao certo o que
+              sobrou.</p>
+            <p style="margin:0;padding:18px 0;border-top:1px solid #D9D0C7;font-size:18px"><strong
+                style="font-weight:700">Profissionais liberais</strong> que cuidam de tudo sozinhos.</p>
+            <p
+              style="margin:0;padding:18px 0;border-top:1px solid #D9D0C7;border-bottom:1px solid #D9D0C7;font-size:18px">
+              <strong style="font-weight:700">Pequenos empresários</strong> que faturam bem, mas sentem que o financeiro
+              está desorganizado.</p>
+          </div>
+          <p class="audience-closing"
+            style="margin:32px 0 0;font-family:Urbanist,sans-serif;font-size:22px;line-height:1.35">Se você trabalha
+            muito e ainda assim não tem clareza do resultado, a Valorizza foi feita para você.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. COMO FUNCIONA -->
+    <section class="section-box-lg reveal"
+      style="width:100%;max-width:1200px;margin:0 auto;padding:104px 32px;box-sizing:border-box">
+      <h2 class="section-heading"
+        style="margin:0 0 56px;font-family:Urbanist,sans-serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.15">
+        Simples de começar, leve de manter</h2>
+      <div class="steps-grid"
+        style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:40px">
+        <div>
+          <p class="step-number"
+            style="margin:0 0 16px;font-family:Urbanist,sans-serif;font-size:56px;font-weight:300;line-height:1;color:#977861">
+            1</p>
+          <h3 style="margin:0 0 12px;font-family:Urbanist,sans-serif;font-weight:500;font-size:24px">Conversa inicial
+          </h3>
+          <p style="margin:0;font-size:16px;color:#2E3550">Você me conta, pelo WhatsApp, como está o seu momento e o que
+            mais pesa no dia a dia.</p>
+        </div>
+        <div>
+          <p class="step-number"
+            style="margin:0 0 16px;font-family:Urbanist,sans-serif;font-size:56px;font-weight:300;line-height:1;color:#977861">
+            2</p>
+          <h3 style="margin:0 0 12px;font-family:Urbanist,sans-serif;font-weight:500;font-size:24px">Diagnóstico</h3>
+          <p style="margin:0;font-size:16px;color:#2E3550">Entendemos como o dinheiro entra e sai da sua empresa e o que
+            precisa de ajuste primeiro.</p>
+        </div>
+        <div>
+          <p class="step-number"
+            style="margin:0 0 16px;font-family:Urbanist,sans-serif;font-size:56px;font-weight:300;line-height:1;color:#977861">
+            3</p>
+          <h3 style="margin:0 0 12px;font-family:Urbanist,sans-serif;font-weight:500;font-size:24px">Rotina funcionando
+          </h3>
+          <p style="margin:0;font-size:16px;color:#2E3550">O financeiro passa a rodar com método. Você acompanha tudo
+            com relatórios claros e responde só ao que precisa de você.</p>
+        </div>
+      </div>
+      <a class="btn steps-cta cta-full-mobile"
+        href="https://wa.me/5569992693416?text=Oi%2C%20Danieli!%20Quero%20dar%20o%20primeiro%20passo%20para%20organizar%20meu%20financeiro."
+        target="_blank" rel="noopener noreferrer"
+        style="margin-top:56px;background:#7A5C45;color:#FFFFFF;padding:16px 32px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;min-height:52px;box-sizing:border-box;display:inline-flex;align-items:center">Quero
+        dar o primeiro passo</a>
+    </section>
+
+    <!-- 7. SOBRE -->
+    <section id="sobre" style="width:100%;background:#FFFFFF">
+      <div class="section-box split-flex"
+        style="width:100%;max-width:1200px;margin:0 auto;padding:96px 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:64px;align-items:center">
+        <div class="reveal reveal-scale" style="flex:1 1 360px;min-width:0">
+          <div class="photo-frame" style="max-width:440px;aspect-ratio:2/3">
+            <img src="assets/images/danieli-bio.webp" alt="Danieli Vale — Contadora e fundadora da Valorizza" loading="lazy">
+          </div>
+        </div>
+        <div class="reveal" style="flex:1 1 440px;min-width:0">
+          <p
+            style="margin:0 0 16px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#7A5C45">
+            Sobre a Danieli</p>
+          <h2
+            style="margin:0 0 28px;font-family:Urbanist,sans-serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.15">
+            Quem cuida do seu financeiro</h2>
+          <p class="about-text" style="margin:0 0 18px;font-size:18px;color:#2E3550">Sou a Danieli Vale, contadora e
+            fundadora da Valorizza. Trabalhei por mais de 7 anos no mercado financeiro, em instituição bancária. Nos
+            atendimentos, eu via o mesmo cenário: empresários que usavam o extrato da conta para saber o que entrou e o
+            que saiu, sem conseguir estruturar um fluxo de caixa, um plano de contas alinhado ou descobrir o lucro real
+            do negócio.</p>
+          <p class="about-text" style="margin:0 0 28px;font-size:18px;color:#2E3550">Com essa vivência e a minha
+            formação em contabilidade, procurei algo que pudesse agregar de verdade na vida do meu cliente: levar saúde
+            financeira e consciência financeira para quem empreende.</p>
+          <p class="about-quote"
+            style="margin:0 0 32px;padding:4px 0 4px 20px;border-left:2px solid #977861;font-family:Urbanist,sans-serif;font-size:26px;line-height:1.3">
+            Quem valoriza o tempo, governa o dinheiro.</p>
+          <a class="btn cta-full-mobile"
+            href="https://wa.me/5569992693416?text=Oi%2C%20Danieli!%20Gostaria%20de%20conversar%20com%20voc%C3%AA."
+            target="_blank" rel="noopener noreferrer"
+            style="background:#7A5C45;color:#FFFFFF;padding:16px 32px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;min-height:52px;box-sizing:border-box;display:inline-flex;align-items:center">Conversar
+            com a Danieli</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PROVA SOCIAL -->
+    <section class="section-box-lg reveal"
+      style="width:100%;max-width:1200px;margin:0 auto;padding:104px 32px;box-sizing:border-box">
+      <p
+        style="margin:0 0 16px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#7A5C45">
+        Quem já passou por isso</p>
+      <h2
+        style="margin:0 0 20px;max-width:760px;font-family:Urbanist,sans-serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.15">
+        O que muda quando o financeiro passa a ter método</h2>
+      <p class="cases-lead" style="margin:0 0 48px;font-size:15px;color:#454B63">Casos reais de clientes, sem
+        identificação.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px">
+        <div class="case-card"
+          style="background:#FFFFFF;padding:32px 28px;box-sizing:border-box;color:#2E3550;display:flex;flex-direction:column;gap:14px">
+          <h3
+            style="margin:0;font-family:Urbanist,sans-serif;font-weight:500;font-size:22px;line-height:1.25;color:#000C2E">
+            Clínica de estética avançada</h3>
+          <p style="margin:0;font-size:16px"><strong style="color:#7A5C45">Antes:</strong> Não conseguia conferir os
+            lançamentos nem ter certeza de que tudo o que vendeu no dia tinha entrado na conta. Não sabia o lucro real e
+            comprava em vários boletos pequenos, achando que assim pagava menos.</p>
+          <p style="margin:0;font-size:16px"><strong style="color:#7A5C45">Depois:</strong> Com o financeiro organizado,
+            vimos que os boletos pequenos somavam o mesmo valor de uma compra maior. Ele passou a fazer compras
+            estratégicas, com preço melhor do fornecedor e pagamentos mais organizados.</p>
+        </div>
+        <div class="case-card"
+          style="background:#FFFFFF;padding:32px 28px;box-sizing:border-box;color:#2E3550;display:flex;flex-direction:column;gap:14px">
+          <h3
+            style="margin:0;font-family:Urbanist,sans-serif;font-weight:500;font-size:22px;line-height:1.25;color:#000C2E">
+            Empreendedor MEI</h3>
+          <p style="margin:0;font-size:16px"><strong style="color:#7A5C45">Antes:</strong> Acreditava que faturava pouco
+            e que era desorganizado, porque não conseguia enxergar o próprio faturamento.</p>
+          <p style="margin:0;font-size:16px"><strong style="color:#7A5C45">Depois:</strong> Descobriu que fatura bem.
+            Hoje se organiza para sair do MEI e abrir empresa, comprou um novo acervo de decoração para atender mais
+            clientes e viu que consegue poupar com metas.</p>
+        </div>
+        <div class="case-card"
+          style="background:#FFFFFF;padding:32px 28px;box-sizing:border-box;color:#2E3550;display:flex;flex-direction:column;gap:14px">
+          <h3
+            style="margin:0;font-family:Urbanist,sans-serif;font-weight:500;font-size:22px;line-height:1.25;color:#000C2E">
+            Clínica médica</h3>
+          <p style="margin:0;font-size:16px"><strong style="color:#7A5C45">Antes:</strong> Trabalha com consultas e
+            protocolos injetáveis de vitaminas e saúde. Não tinha segurança para precificar e, por isso, tinha
+            dificuldade de fechar os protocolos com os pacientes.</p>
+          <p style="margin:0;font-size:16px"><strong style="color:#7A5C45">Depois:</strong> Levantamos as entradas e
+            saídas e refizemos a precificação: ele cobrava acima do mercado, com margem alta, mas pouco competitivo.
+            Hoje os protocolos injetáveis são 50% da receita da clínica.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FAQ -->
+    <section id="perguntas" style="width:100%;background:#FFFFFF">
+      <div class="section-box reveal" style="width:100%;max-width:900px;margin:0 auto;padding:96px 32px;box-sizing:border-box">
+        <p
+          style="margin:0 0 16px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#7A5C45">
+          Perguntas frequentes</p>
+        <h2 class="section-heading"
+          style="margin:0 0 48px;font-family:Urbanist,sans-serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1.15">
+          Tire as dúvidas antes de conversar</h2>
+
+        <details open="" style="border-top:1px solid #D9D0C7;padding:0">
+          <summary class="faq-summary"
+            style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;font-family:Urbanist,sans-serif;font-size:21px;font-weight:500">
+            <span>Funciona mesmo 100% online?</span><span class="plus"
+              style="font-size:28px;color:#7A5C45;transition:transform .2s">+</span></summary>
+          <p class="faq-answer" style="margin:0 0 24px;font-size:17px;color:#2E3550">Sim. Atendemos empresas de todo o
+            Brasil por WhatsApp, e-mail e videochamada.</p>
+        </details>
+        <details style="border-top:1px solid #D9D0C7">
+          <summary class="faq-summary"
+            style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;font-family:Urbanist,sans-serif;font-size:21px;font-weight:500">
+            <span>Vou perder o controle da minha empresa?</span><span class="plus"
+              style="font-size:28px;color:#7A5C45;transition:transform .2s">+</span></summary>
+          <p class="faq-answer" style="margin:0 0 24px;font-size:17px;color:#2E3550">Não. Você continua decidindo. A
+            gente executa a rotina e mostra tudo com clareza, para você decidir com segurança.</p>
+        </details>
+        <details style="border-top:1px solid #D9D0C7">
+          <summary class="faq-summary"
+            style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;font-family:Urbanist,sans-serif;font-size:21px;font-weight:500">
+            <span>Preciso trocar de banco ou de sistema?</span><span class="plus"
+              style="font-size:28px;color:#7A5C45;transition:transform .2s">+</span></summary>
+          <p class="faq-answer" style="margin:0 0 24px;font-size:17px;color:#2E3550">Não necessariamente. Começamos pelo
+            que você já usa e organizamos a partir daí.</p>
+        </details>
+        <details style="border-top:1px solid #D9D0C7">
+          <summary class="faq-summary"
+            style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;font-family:Urbanist,sans-serif;font-size:21px;font-weight:500">
+            <span>Meus dados ficam seguros?</span><span class="plus"
+              style="font-size:28px;color:#7A5C45;transition:transform .2s">+</span></summary>
+          <p class="faq-answer" style="margin:0 0 24px;font-size:17px;color:#2E3550">Sim. Tratamos as informações da sua
+            empresa com sigilo e responsabilidade. [INCLUIR COMO VOCÊ GARANTE ISSO]</p>
+        </details>
+        <details style="border-top:1px solid #D9D0C7">
+          <summary class="faq-summary"
+            style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;font-family:Urbanist,sans-serif;font-size:21px;font-weight:500">
+            <span>Quanto custa?</span><span class="plus"
+              style="font-size:28px;color:#7A5C45;transition:transform .2s">+</span></summary>
+          <p class="faq-answer" style="margin:0 0 24px;font-size:17px;color:#2E3550">Depende do tamanho e da rotina do
+            seu negócio. Na conversa inicial eu entendo o seu cenário e apresento o valor com transparência.</p>
+        </details>
+        <details style="border-top:1px solid #D9D0C7;border-bottom:1px solid #D9D0C7">
+          <summary class="faq-summary"
+            style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;font-family:Urbanist,sans-serif;font-size:21px;font-weight:500">
+            <span>Meu negócio é pequeno. Faz sentido?</span><span class="plus"
+              style="font-size:28px;color:#7A5C45;transition:transform .2s">+</span></summary>
+          <p class="faq-answer" style="margin:0 0 24px;font-size:17px;color:#2E3550">Faz, e muito. É justamente quando a
+            empresa está crescendo que o financeiro mais precisa de organização.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- 10. CHAMADA FINAL -->
+    <section style="width:100%;background:#000C2E;color:#F1EDE9">
+      <div class="section-box-lg reveal reveal-scale"
+        style="width:100%;max-width:900px;margin:0 auto;padding:104px 32px;box-sizing:border-box;text-align:center">
+        <h2
+          style="margin:0 0 24px;font-family:Urbanist,sans-serif;font-weight:300;font-size:clamp(32px,4.2vw,56px);line-height:1.12">
+          Seu financeiro não precisa ser mais uma coisa na sua cabeça.</h2>
+        <p class="final-cta-lead" style="margin:0 auto 40px;max-width:640px;font-size:19px;color:#D5D8E3">Vamos
+          conversar sobre o seu momento? Eu escuto, entendo o seu cenário e mostro o primeiro passo para você ter mais
+          clareza, mais tempo e mais tranquilidade.</p>
+        <a class="btn cta-full-mobile"
+          href="https://wa.me/5569992693416?text=Oi%2C%20Danieli!%20Vi%20o%20site%20da%20Valorizza%20e%20quero%20organizar%20o%20financeiro%20da%20minha%20empresa."
+          target="_blank" rel="noopener noreferrer"
+          style="background:#C4A58C;color:#000C2E;padding:18px 36px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;min-height:52px;box-sizing:border-box;display:inline-flex;align-items:center">Falar
+          com a Danieli no WhatsApp</a>
+      </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer style="width:100%;background:#000C2E;color:#F1EDE9;border-top:1px solid #1B2850">
+      <div class="footer-top"
+        style="width:100%;max-width:1200px;margin:0 auto;padding:56px 32px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:40px 64px;justify-content:space-between">
+        <div style="flex:1 1 320px;min-width:0">
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:16px">
+            <svg width="30" height="34" viewBox="0 0 30 34" aria-hidden="true">
+              <path d="M3 2h24M3 32h24M5 2c0 10 20 12 20 30M25 2c0 18-20 20-20 30" fill="none" stroke="#F1EDE9"
+                stroke-width="1.6"></path>
             </svg>
-          </button>
-
-          <div class="carousel-track-wrapper" id="planos-carousel-wrapper">
-            <div class="carousel-track" id="planos-carousel-track">
-
-              <!-- Solução 1: BPO Financeiro Completo (Destaque) -->
-              <div class="plano-card plano-card-featured carousel-slide">
-                <div>
-                  <h3>BPO Financeiro Completo</h3>
-                  <p>Terceirização integral da rotina financeira: conciliação bancária diária, gestão de contas, emissão de notas e relatórios periódicos.</p>
-                </div>
-                <a href="https://wa.me/5569992693416?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20BPO%20Financeiro%20Completo."
-                  class="btn-plan-cta" target="_blank" rel="noopener noreferrer" aria-label="Consultar BPO Financeiro">
-                  Consultar solução
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="5" y1="12" x2="19" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
-              </div>
-
-              <!-- Solução 2: Contas a Pagar & Receber -->
-              <div class="plano-card carousel-slide">
-                <div>
-                  <h3>Contas a Pagar &amp; Receber</h3>
-                  <p>Agendamento rigoroso de pagamentos, emissão de boletos, régua de cobrança preventiva e controle de inadimplência para proteger seu caixa.</p>
-                </div>
-                <a href="https://wa.me/5569992693416?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Contas%20a%20Pagar%20e%20Receber."
-                  class="btn-plan-cta" target="_blank" rel="noopener noreferrer" aria-label="Consultar Contas a Pagar e Receber">
-                  Consultar solução
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="5" y1="12" x2="19" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
-              </div>
-
-              <!-- Solução 3: Fluxo de Caixa & Previsibilidade -->
-              <div class="plano-card carousel-slide">
-                <div>
-                  <h3>Fluxo de Caixa &amp; Projeção</h3>
-                  <p>Acompanhamento diário das entradas e saídas com projeção de cenários, garantindo que você nunca seja pego de surpresa no final do mês.</p>
-                </div>
-                <a href="https://wa.me/5569992693416?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Fluxo%20de%20Caixa%20e%20Proje%C3%A7%C3%B5es."
-                  class="btn-plan-cta" target="_blank" rel="noopener noreferrer" aria-label="Consultar Fluxo de Caixa">
-                  Consultar solução
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="5" y1="12" x2="19" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
-              </div>
-
-              <!-- Solução 4: Relatórios & DRE Gerencial -->
-              <div class="plano-card carousel-slide">
-                <div>
-                  <h3>Relatórios Gerenciais &amp; DRE</h3>
-                  <p>Transformação de dados em relatórios visuais e objetivos. Saiba com precisão sua margem de lucro, ponto de equilíbrio e principais centros de custo.</p>
-                </div>
-                <a href="https://wa.me/5569992693416?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Relat%C3%B3rios%20Gerenciais%20e%20DRE."
-                  class="btn-plan-cta" target="_blank" rel="noopener noreferrer" aria-label="Consultar Relatórios Gerenciais">
-                  Consultar solução
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="5" y1="12" x2="19" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
-              </div>
-
-              <!-- Solução 5: Organização & Diagnóstico Financeiro -->
-              <div class="plano-card carousel-slide">
-                <div>
-                  <h3>Diagnóstico &amp; Organização</h3>
-                  <p>Mapeamento dos processos atuais, eliminação de gargalos e desorganização, integrando ferramentas adequadas para a rotina financeira fluir.</p>
-                </div>
-                <a href="https://wa.me/5569992693416?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Diagn%C3%B3stico%20e%20Organiza%C3%A7%C3%A3o%20Financeira."
-                  class="btn-plan-cta" target="_blank" rel="noopener noreferrer" aria-label="Consultar Diagnóstico Financeiro">
-                  Consultar solução
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="5" y1="12" x2="19" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
-              </div>
-
-              <!-- Solução 6: Consultoria Estratégica -->
-              <div class="plano-card carousel-slide">
-                <div>
-                  <h3>Consultoria Estratégica</h3>
-                  <p>Reuniões de acompanhamento estratégico individual para avaliar metas de faturamento, precificação de produtos/serviços e tomada de decisão.</p>
-                </div>
-                <a href="https://wa.me/5569992693416?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Consultoria%20Financeira%20Estrat%C3%A9gica."
-                  class="btn-plan-cta" target="_blank" rel="noopener noreferrer"
-                  aria-label="Agendar Consultoria Financeira">
-                  Agendar consulta
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="5" y1="12" x2="19" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
-              </div>
-
-            </div>
+            <span style="display:flex;flex-direction:column;line-height:1.1">
+              <span style="font-family:Urbanist,sans-serif;font-size:24px;letter-spacing:.14em">VALORIZZA</span>
+              <span style="font-size:10px;letter-spacing:.26em;font-weight:600;color:#C9CCD8">GESTÃO FINANCEIRA</span>
+            </span>
           </div>
-
-          <button class="carousel-nav-btn carousel-next" id="planos-next-btn" aria-label="Próxima opção">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="9 18 15 12 9 6"></polyline>
-            </svg>
-          </button>
+          <p style="margin:0;font-size:15px;color:#C9CCD8;max-width:380px">Simplificamos processos, valorizando o tempo
+            e o dinheiro de cada empresário.</p>
         </div>
-
-        <!-- Indicadores / Dots -->
-        <div class="carousel-dots" id="planos-carousel-dots" role="tablist"
-          aria-label="Navegação das soluções"></div>
-
+        <div style="flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:6px;font-size:16px">
+          <a href="https://wa.me/5569992693416" target="_blank" rel="noopener noreferrer" style="padding:8px 0">WhatsApp
+            · (69) 99269-3416</a>
+          <a href="https://www.instagram.com/valorizzagestaofinanceira" target="_blank" rel="noopener noreferrer"
+            style="padding:8px 0">Instagram · @valorizzagestaofinanceira</a>
+          <a href="mailto:valorizzagestaofinanceira@gmail.com"
+            style="padding:8px 0">valorizzagestaofinanceira@gmail.com</a>
+          <p style="margin:8px 0 0;color:#C9CCD8;font-size:15px">Atendimento em todo o Brasil</p>
+        </div>
       </div>
-    </section>
-
-    <!-- 4. CTA FINAL -->
-    <section class="section cta-section" id="cta-final">
-      <div class="container">
-
-        <div class="cta-card-premium reveal reveal-scale">
-
-          <!-- Conteúdo Textual -->
-          <div class="cta-content-premium">
-            <h2>Gestão financeira vai além dos números. É sobre valorizar o seu tempo e o seu negócio.</h2>
-            <p>Você não precisa carregar o peso do financeiro sozinho. Conte com a Valorizza como o braço financeiro do seu negócio e tenha mais clareza, tempo e segurança para crescer.</p>
-            <div class="cta-btn-wrapper">
-              <a href="https://wa.me/5569992693416?text=Ol%C3%A1%2C%20Danieli!%20Gostaria%20de%20uma%20conversa%20sobre%20a%20gest%C3%A3o%20financeira%20da%20minha%20empresa."
-                class="btn btn-primary" target="_blank" rel="noopener noreferrer"
-                aria-label="Falar com Danieli Vale no WhatsApp">
-                Falar com Danieli Vale no WhatsApp
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </a>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- 5. RODAPÉ & CONTATO -->
-    <footer class="footer">
-      <div class="container">
-        <div class="footer-content reveal">
-          <img src="logo.png" alt="Valorizza Gestão Financeira" class="footer-logo" loading="lazy">
-
-          <!-- Informações de Contato Oficiais -->
-          <div class="footer-contact-grid">
-            <a href="https://wa.me/5569992693416?text=Ol%C3%A1%2C%20Danieli!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Valorizza%20Gest%C3%A3o%20Financeira."
-               class="footer-contact-item" target="_blank" rel="noopener noreferrer">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18">
-                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
-              </svg>
-              <span>(69) 99269-3416</span>
-            </a>
-
-            <a href="https://www.instagram.com/valorizzagestaofinanceira" class="footer-contact-item" target="_blank" rel="noopener noreferrer">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18">
-                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-              </svg>
-              <span>@valorizzagestaofinanceira</span>
-            </a>
-
-            <a href="mailto:valorizzagestaofinanceira@gmail.com" class="footer-contact-item">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18">
-                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-              </svg>
-              <span>valorizzagestaofinanceira@gmail.com</span>
-            </a>
-
-            <div class="footer-contact-item footer-address-item">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18">
-                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
-                <circle cx="12" cy="10" r="3"></circle>
-              </svg>
-              <span>Rua Portugal, nº 2179 – Cerejeiras, RO – CEP: 76997-000</span>
-            </div>
-          </div>
-
-          <p class="footer-copyright">&copy; <span id="year">2026</span> Valorizza Gestão Financeira. Todos os direitos reservados.
-            Danieli Vale &bull; Contadora e Especialista em Gestão Financeira.</p>
-          <p class="footer-credit">Estrutura de Gestão Financeira 100% Remota &bull; Atendimento em Todo o Brasil</p>
-        </div>
+      <div class="footer-bottom"
+        style="width:100%;max-width:1200px;margin:0 auto;padding:0 32px 40px;box-sizing:border-box">
+        <p style="margin:0;font-size:13px;color:#C9CCD8">© 2026 Valorizza Gestão Financeira. Todos os direitos
+          reservados. Danieli Vale · Contadora e Especialista em Gestão Financeira</p>
       </div>
     </footer>
 
-    <!-- 6. BOTÃO FLUTUANTE DO WHATSAPP -->
-    <a href="https://wa.me/5569992693416?text=Ol%C3%A1%2C%20Danieli!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Valorizza%20Gest%C3%A3o%20Financeira."
-      class="whatsapp-float" target="_blank" rel="noopener noreferrer"
-      aria-label="Falar com Danieli Vale no WhatsApp">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path
-          d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
-        </path>
-      </svg>
-    </a>
-
   </div>
 
-  <!-- POPUP / MODAL: SOBRE DANIELI VALE & VALORIZZA -->
-  <div class="modal-backdrop" id="sobre-modal" role="dialog" aria-modal="true" aria-labelledby="modal-sobre-title"
-    aria-hidden="true" data-lenis-prevent>
-    <div class="modal-container" data-lenis-prevent>
-      <!-- Botão Fechar -->
-      <button type="button" class="modal-close-btn" id="close-sobre-modal-btn" aria-label="Fechar popup">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-          stroke-linecap="round" stroke-linejoin="round">
-          <line x1="18" y1="6" x2="6" y2="18"></line>
-          <line x1="6" y1="6" x2="18" y2="18"></line>
-        </svg>
-      </button>
-
-      <div class="modal-content-grid">
-        <!-- Coluna Esquerda: Texto + Links -->
-        <div class="modal-text-col">
-          <div class="modal-logo-wrapper">
-            <img src="logo.png" alt="Valorizza Gestão Financeira" class="modal-logo">
-            <h2 class="modal-title sr-only" id="modal-sobre-title">Valorizza Gestão Financeira</h2>
-          </div>
-          
-          <div style="margin-bottom: 20px;">
-            <h3 style="font-family: var(--font-title); font-size: 1.5rem; color: var(--color-text); margin-bottom: 6px; font-weight: 500;">Danieli Vale</h3>
-            <p style="font-size: 0.88rem; color: var(--color-accent); font-weight: 600; margin-bottom: 16px;">Contadora | Especialista em Gestão Financeira</p>
-          </div>
-
-          <p>Sou <strong>Danieli Vale</strong>, contadora e fundadora da <strong>Valorizza Gestão Financeira</strong>. Minha trajetória no setor bancário, aliada à formação contábil, me proporcionou uma visão estratégica sobre negócios, finanças e a importância de decisões bem fundamentadas.</p>
-
-          <p>Acredito que o empresário <strong>não precisa fazer tudo sozinho</strong> para manter o controle financeiro da sua empresa.</p>
-
-          <p>Por isso, através da Valorizza, ofereço uma estrutura de gestão financeira <strong>100% remota</strong>, capaz de atender empresas independentemente de sua localização, com proximidade, organização e informações confiáveis no dia a dia.</p>
-
-          <p>Atuamos como o braço financeiro do seu negócio, cuidando das rotinas financeiras, acompanhando resultados e transformando números em informações que facilitam suas decisões.</p>
-
-          <p>Meu diferencial é unir a execução financeira a um <strong>olhar estratégico e humano</strong>, compreendendo a realidade de cada empresa e proporcionando ao empresário mais clareza, segurança e tempo para focar no crescimento do seu negócio.</p>
-
-          <blockquote class="bio-quote-callout" style="margin-bottom: 24px;">
-            “Para mim, gestão financeira vai além dos números. É sobre valorizar o tempo, o dinheiro e as decisões de quem empreende.”
-          </blockquote>
-
-          <!-- Cartões de Links Principais -->
-          <div class="sobre-links-stack">
-            <!-- Cartão 1: WhatsApp -->
-            <a href="https://wa.me/5569992693416?text=Ol%C3%A1%2C%20Danieli!%20Gostaria%20de%20falar%20sobre%20a%20Valorizza."
-              class="minimal-link-card" target="_blank" rel="noopener noreferrer"
-              aria-label="Falar com Danieli Vale no WhatsApp">
-              <div class="link-card-left">
-                <div class="link-card-icon-box">
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                    <path
-                      d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
-                    </path>
-                  </svg>
-                </div>
-                <div class="link-card-info">
-                  <span class="link-card-title">WhatsApp</span>
-                  <span class="link-card-sub">(69) 99269-3416</span>
-                </div>
-              </div>
-              <div class="link-card-arrow-box">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7"></line>
-                  <polyline points="7 7 17 7 17 17"></polyline>
-                </svg>
-              </div>
-            </a>
-
-            <!-- Cartão 2: Instagram -->
-            <a href="https://www.instagram.com/valorizzagestaofinanceira" class="minimal-link-card" target="_blank" rel="noopener noreferrer"
-              aria-label="Acompanhar a Valorizza no Instagram">
-              <div class="link-card-left">
-                <div class="link-card-icon-box">
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                  </svg>
-                </div>
-                <div class="link-card-info">
-                  <span class="link-card-title">Instagram</span>
-                  <span class="link-card-sub">@valorizzagestaofinanceira</span>
-                </div>
-              </div>
-              <div class="link-card-arrow-box">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7"></line>
-                  <polyline points="7 7 17 7 17 17"></polyline>
-                </svg>
-              </div>
-            </a>
-
-            <!-- Cartão 3: E-mail -->
-            <a href="mailto:valorizzagestaofinanceira@gmail.com" class="minimal-link-card"
-              aria-label="Enviar e-mail para a Valorizza">
-              <div class="link-card-left">
-                <div class="link-card-icon-box">
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-                  </svg>
-                </div>
-                <div class="link-card-info">
-                  <span class="link-card-title">E-mail</span>
-                  <span class="link-card-sub">valorizzagestaofinanceira@gmail.com</span>
-                </div>
-              </div>
-              <div class="link-card-arrow-box">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7"></line>
-                  <polyline points="7 7 17 7 17 17"></polyline>
-                </svg>
-              </div>
-            </a>
-          </div>
-
-          <p style="font-size: 0.8rem; color: var(--color-text-muted); margin-top: 14px; line-height: 1.5;">
-            <strong>Endereço:</strong> Rua Portugal, nº 2179 – Cerejeiras/RO – CEP: 76997-000
-          </p>
-        </div>
-
-        <!-- Coluna Direita: Foto da Fundadora -->
-        <div class="modal-image-col">
-          <div class="modal-image-wrapper">
-            <img src="img/danieli-modal.jpg" alt="Danieli Vale — Valorizza Gestão Financeira" class="modal-img" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Biblioteca Lenis para Rolagem Suave Premium -->
+  <!-- Biblioteca Lenis para Rolagem Suave -->
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
-
   <script>
-    // Flag de JS ativo
     document.documentElement.classList.add('js-loaded');
-
-    // Instância global do Lenis para controle suave e pausar/retomar em modal
     let lenis = null;
 
-    // 1. Rolagem Suave Premium (Lenis com Fallback Nativo)
     const initSmoothScroll = () => {
       const isReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (isReducedMotion) return;
@@ -641,7 +560,6 @@
         console.warn('Lenis scroll init:', err);
       }
 
-      // Navegação suave para âncoras internas (#)
       document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
           const targetId = this.getAttribute('href');
@@ -659,13 +577,11 @@
       });
     };
 
-    // 2. Animação Hero & Reveal on Scroll via IntersectionObserver
     const revealAllElements = () => {
-      document.querySelectorAll('.fade-in-up').forEach(el => el.classList.add('visible'));
       document.querySelectorAll('.reveal').forEach(el => el.classList.add('active'));
     };
 
-    const initHeroAndScroll = () => {
+    const initRevealOnScroll = () => {
       try {
         const isReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         if (isReducedMotion) {
@@ -673,15 +589,6 @@
           return;
         }
 
-        // Animação imediata de entrada na Hero
-        const heroElements = document.querySelectorAll('.hero-full .fade-in-up, .hero-split .fade-in-up, .hero .fade-in-up');
-        heroElements.forEach((el, index) => {
-          setTimeout(() => {
-            el.classList.add('visible');
-          }, 80 + index * 120);
-        });
-
-        // IntersectionObserver dinâmico para Reveal on Scroll ao rolar a página
         if ('IntersectionObserver' in window) {
           const revealObserver = new IntersectionObserver((entries, obs) => {
             entries.forEach(entry => {
@@ -691,13 +598,13 @@
               }
             });
           }, {
-            threshold: 0.12,
+            threshold: 0.1,
             rootMargin: '0px 0px -40px 0px'
           });
 
           document.querySelectorAll('.reveal').forEach(el => {
             const rect = el.getBoundingClientRect();
-            if (rect.top < window.innerHeight * 0.92 && rect.bottom > 0) {
+            if (rect.top < window.innerHeight * 0.95 && rect.bottom > 0) {
               el.classList.add('active');
             } else {
               revealObserver.observe(el);
@@ -712,369 +619,11 @@
       }
     };
 
-    // Failsafe exclusivo para impressão de tela
     window.addEventListener('beforeprint', revealAllElements);
 
-    // 3. Hide WhatsApp Floating Button on final CTA visibility
-    const handleWhatsappFloat = () => {
-      const whatsappBtn = document.querySelector(".whatsapp-float");
-      const ctaSection = document.querySelector("#cta-final");
-
-      if (!whatsappBtn || !ctaSection) return;
-      if (!window.IntersectionObserver) return;
-
-      const ctaObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            whatsappBtn.classList.add("whatsapp-hidden");
-          } else {
-            whatsappBtn.classList.remove("whatsapp-hidden");
-          }
-        });
-      }, {
-        threshold: 0.1
-      });
-
-      ctaObserver.observe(ctaSection);
-    };
-
-    // 4. Infinite Auto-Play Touch Carousel for Soluções
-    const initPlanosCarousel = () => {
-      const container = document.getElementById('planos-carousel-container');
-      const wrapper = document.getElementById('planos-carousel-wrapper');
-      const track = document.getElementById('planos-carousel-track');
-      const prevBtn = document.getElementById('planos-prev-btn');
-      const nextBtn = document.getElementById('planos-next-btn');
-      const dotsContainer = document.getElementById('planos-carousel-dots');
-
-      if (!container || !wrapper || !track) return;
-
-      const originalSlides = Array.from(track.querySelectorAll('.carousel-slide'));
-      const totalReal = originalSlides.length;
-      if (totalReal === 0) return;
-
-      // Criar indicadores (dots)
-      dotsContainer.innerHTML = '';
-      const dots = [];
-      for (let i = 0; i < totalReal; i++) {
-        const dot = document.createElement('button');
-        dot.className = `carousel-dot ${i === 0 ? 'active' : ''}`;
-        dot.setAttribute('aria-label', `Ir para a opção ${i + 1}`);
-        dot.addEventListener('click', () => {
-          goToSlide(cloneCount + i);
-        });
-        dotsContainer.appendChild(dot);
-        dots.push(dot);
-      }
-
-      // Duplicação infinita (clones antes e depois)
-      const cloneCount = totalReal;
-
-      // Clones ao final
-      originalSlides.forEach(slide => {
-        const clone = slide.cloneNode(true);
-        clone.classList.add('is-clone');
-        track.appendChild(clone);
-      });
-
-      // Clones ao início (ordem reversa para prepend)
-      [...originalSlides].reverse().forEach(slide => {
-        const clone = slide.cloneNode(true);
-        clone.classList.add('is-clone');
-        track.insertBefore(clone, track.firstChild);
-      });
-
-      const allSlides = Array.from(track.querySelectorAll('.carousel-slide'));
-      let currentIndex = cloneCount;
-      let isTransitioning = false;
-      let autoPlayTimer = null;
-      const autoPlayDelay = 2600;
-
-      let isDragging = false;
-      let startX = 0;
-      let startY = 0;
-      let diffX = 0;
-      let isHorizontalSwipe = null;
-      let wasDragged = false;
-
-      const getSlideStep = () => {
-        const firstSlide = allSlides[0];
-        const gap = parseFloat(window.getComputedStyle(track).gap) || 24;
-        return firstSlide.getBoundingClientRect().width + gap;
-      };
-
-      const updateDots = () => {
-        const realIndex = ((currentIndex - cloneCount) % totalReal + totalReal) % totalReal;
-        dots.forEach((dot, idx) => {
-          dot.classList.toggle('active', idx === realIndex);
-        });
-      };
-
-      const updatePosition = (animate = true) => {
-        const step = getSlideStep();
-        if (animate) {
-          track.classList.remove('no-transition');
-        } else {
-          track.classList.add('no-transition');
-        }
-        track.style.transform = `translate3d(-${currentIndex * step}px, 0, 0)`;
-        updateDots();
-      };
-
-      const nextSlide = () => {
-        if (isTransitioning) return;
-        isTransitioning = true;
-        currentIndex++;
-        updatePosition(true);
-      };
-
-      const prevSlide = () => {
-        if (isTransitioning) return;
-        isTransitioning = true;
-        currentIndex--;
-        updatePosition(true);
-      };
-
-      const goToSlide = (targetIndex) => {
-        if (isTransitioning) return;
-        isTransitioning = true;
-        currentIndex = targetIndex;
-        updatePosition(true);
-      };
-
-      track.addEventListener('transitionend', () => {
-        isTransitioning = false;
-        if (currentIndex >= totalReal + cloneCount) {
-          currentIndex -= totalReal;
-          updatePosition(false);
-        } else if (currentIndex < cloneCount) {
-          currentIndex += totalReal;
-          updatePosition(false);
-        }
-      });
-
-      if (nextBtn) {
-        nextBtn.addEventListener('click', () => {
-          nextSlide();
-          resetAutoPlay();
-        });
-      }
-
-      if (prevBtn) {
-        prevBtn.addEventListener('click', () => {
-          prevSlide();
-          resetAutoPlay();
-        });
-      }
-
-      const startAutoPlay = () => {
-        stopAutoPlay();
-        autoPlayTimer = setInterval(() => {
-          if (!isDragging && document.visibilityState !== 'hidden') {
-            nextSlide();
-          }
-        }, autoPlayDelay);
-      };
-
-      const stopAutoPlay = () => {
-        if (autoPlayTimer) {
-          clearInterval(autoPlayTimer);
-          autoPlayTimer = null;
-        }
-      };
-
-      const resetAutoPlay = () => {
-        stopAutoPlay();
-        startAutoPlay();
-      };
-
-      container.addEventListener('mouseenter', stopAutoPlay);
-      container.addEventListener('mouseleave', () => {
-        if (!isDragging) startAutoPlay();
-      });
-
-      const onTouchStart = (e) => {
-        isDragging = true;
-        wasDragged = false;
-        isHorizontalSwipe = null;
-        const touch = e.type.includes('touch') ? e.touches[0] : e;
-        startX = touch.clientX;
-        startY = touch.clientY;
-        diffX = 0;
-        track.classList.add('no-transition');
-        wrapper.classList.add('is-dragging');
-        stopAutoPlay();
-      };
-
-      const onTouchMove = (e) => {
-        if (!isDragging) return;
-        const touch = e.type.includes('touch') ? e.touches[0] : e;
-        const deltaX = touch.clientX - startX;
-        const deltaY = touch.clientY - startY;
-
-        if (isHorizontalSwipe === null) {
-          if (Math.abs(deltaX) > 8 || Math.abs(deltaY) > 8) {
-            isHorizontalSwipe = Math.abs(deltaX) > Math.abs(deltaY);
-          }
-        }
-
-        if (isHorizontalSwipe === false) return;
-        if (isHorizontalSwipe === true && e.cancelable) e.preventDefault();
-
-        diffX = deltaX;
-        if (Math.abs(diffX) > 8) wasDragged = true;
-
-        const step = getSlideStep();
-        const currentTranslate = -(currentIndex * step) + diffX;
-        track.style.transform = `translate3d(${currentTranslate}px, 0, 0)`;
-      };
-
-      const onTouchEnd = () => {
-        if (!isDragging) return;
-        isDragging = false;
-        wrapper.classList.remove('is-dragging');
-        track.classList.remove('no-transition');
-
-        const threshold = 45;
-        if (diffX < -threshold) {
-          nextSlide();
-        } else if (diffX > threshold) {
-          prevSlide();
-        } else {
-          updatePosition(true);
-        }
-
-        setTimeout(() => {
-          wasDragged = false;
-        }, 120);
-
-        resetAutoPlay();
-      };
-
-      track.addEventListener('click', (e) => {
-        if (wasDragged) {
-          e.preventDefault();
-          e.stopPropagation();
-        }
-      }, true);
-
-      wrapper.addEventListener('mousedown', onTouchStart);
-      window.addEventListener('mousemove', onTouchMove);
-      window.addEventListener('mouseup', onTouchEnd);
-
-      wrapper.addEventListener('touchstart', onTouchStart, { passive: true });
-      window.addEventListener('touchmove', onTouchMove, { passive: false });
-      window.addEventListener('touchend', onTouchEnd);
-      window.addEventListener('touchcancel', onTouchEnd);
-
-      let resizeTimeout;
-      window.addEventListener('resize', () => {
-        clearTimeout(resizeTimeout);
-        resizeTimeout = setTimeout(() => {
-          updatePosition(false);
-        }, 100);
-      });
-
-      updatePosition(false);
-      startAutoPlay();
-    };
-
-    // 5. Modal / Popup Sobre Danieli Vale
-    const initSobreModal = () => {
-      const openBtn = document.getElementById('open-sobre-modal-btn');
-      const closeBtn = document.getElementById('close-sobre-modal-btn');
-      const modal = document.getElementById('sobre-modal');
-
-      if (!openBtn || !modal) return;
-
-      const openModal = () => {
-        modal.classList.add('is-active');
-        modal.setAttribute('aria-hidden', 'false');
-        document.body.classList.add('modal-open');
-        if (typeof lenis !== 'undefined' && lenis) {
-          lenis.stop();
-        }
-      };
-
-      const closeModal = () => {
-        modal.classList.remove('is-active');
-        modal.setAttribute('aria-hidden', 'true');
-        document.body.classList.remove('modal-open');
-        if (typeof lenis !== 'undefined' && lenis) {
-          lenis.start();
-        }
-      };
-
-      openBtn.addEventListener('click', (e) => {
-        e.preventDefault();
-        openModal();
-      });
-
-      if (closeBtn) {
-        closeBtn.addEventListener('click', (e) => {
-          e.preventDefault();
-          closeModal();
-        });
-      }
-
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) {
-          closeModal();
-        }
-      });
-
-      const modalContainer = modal.querySelector('.modal-container');
-      if (modalContainer) {
-        modalContainer.addEventListener('wheel', (e) => {
-          e.stopPropagation();
-        }, { passive: true });
-      }
-
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && modal.classList.contains('is-active')) {
-          closeModal();
-        }
-      });
-    };
-
-    // 6. Footer Dynamic Year
-    const updateFooterYear = () => {
-      const yearEl = document.getElementById("year");
-      if (yearEl) {
-        yearEl.textContent = new Date().getFullYear();
-      }
-    };
-
-    // 7. Expandir / Recolher Biografia ("Mostrar mais")
-    const initBioToggles = () => {
-      const bioButtons = document.querySelectorAll('.btn-toggle-bio');
-      bioButtons.forEach(btn => {
-        btn.addEventListener('click', (e) => {
-          e.preventDefault();
-          const bioContainer = btn.closest('.socia-bio');
-          if (!bioContainer) return;
-          const isExpanded = bioContainer.classList.toggle('is-expanded');
-          btn.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
-          const textSpan = btn.querySelector('.btn-toggle-text');
-          if (textSpan) {
-            textSpan.textContent = isExpanded ? 'Mostrar menos' : 'Mostrar mais';
-          }
-          if (typeof lenis !== 'undefined' && lenis && typeof lenis.resize === 'function') {
-            lenis.resize();
-          }
-        });
-      });
-    };
-
-    // Execução Segura e Imediata de Todos os Módulos
     const bootstrap = () => {
       initSmoothScroll();
-      initHeroAndScroll();
-      initBioToggles();
-      handleWhatsappFloat();
-      initPlanosCarousel();
-      initSobreModal();
-      updateFooterYear();
+      initRevealOnScroll();
     };
 
     if (document.readyState === 'loading') {
